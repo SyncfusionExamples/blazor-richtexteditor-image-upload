@@ -11,8 +11,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.RichTextEditor" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.1.41" />
+    <PackageReference Include="Syncfusion.Blazor.RichTextEditor" Version="35.2.15" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.15" />
   </ItemGroup>
 
 </Project>
